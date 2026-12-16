@@ -1,0 +1,4 @@
+node_modules/
+parts/
+voz/voz.wav
+__pycache__/
